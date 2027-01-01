@@ -6,7 +6,7 @@ using MonoMod.RuntimeDetour;
 using RiskOfOptions;
 using RiskOfOptions.Options;
 using RoR2;
-using RoR2BepInExPack.GameAssetPaths.Version_1_35_0;
+using RoR2BepInExPack.GameAssetPathsBetter;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -25,7 +25,7 @@ namespace MercSkinsFix
         public const string PluginGUID = $"___com.{PluginAuthor}.{PluginName}";
         public const string PluginAuthor = "Gorakh";
         public const string PluginName = "MercSkinsFix";
-        public const string PluginVersion = "1.2.4";
+        public const string PluginVersion = "1.2.5";
 
         internal static MercSkinsFixPlugin Instance { get; private set; }
 
@@ -167,6 +167,7 @@ namespace MercSkinsFix
                 Addressables.LoadAssetAsync<SkinDef>(RoR2_Base_Merc.skinMercAltPrisoner_asset).WaitForCompletion(),
                 Addressables.LoadAssetAsync<SkinDef>(RoR2_Base_Merc.skinMercAltColossus_asset).WaitForCompletion(),
                 Addressables.LoadAssetAsync<SkinDef>(RoR2_Base_Merc.skinMercAltVulture_asset).WaitForCompletion(),
+                Addressables.LoadAssetAsync<SkinDef>(RoR2_Base_Merc.skinMercAltFungal_asset).WaitForCompletion(),
             ];
 
             const string SETTING_MOD_GUID = PluginGUID;

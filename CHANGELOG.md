@@ -1,3 +1,7 @@
+**1.2.5 Changes:**
+
+* Fixed certain skins made after AC being broken if the skins fix was enabled for them. (by @saulcapital)
+
 **1.2.4 Changes:**
 
 * Fixed for Alloyed Collective
